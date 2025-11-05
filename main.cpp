@@ -7,7 +7,7 @@
 int main(){
 
     Solver* solver = new Solver();
-    double result = solver->solve(0,4*M_PI,0.00001);
+    double result = solver->solve(0,2*M_PI,0.00001);
     std::cout << result << std::endl;
     
     
